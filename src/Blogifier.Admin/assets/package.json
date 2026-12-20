@@ -14,7 +14,7 @@
     "autosize": "^6.0.1",
     "chart.js": "~2.9.4",
     "easymde": "^2.18.0",
-    "highlight.js": "~10.7.2"
+    "highlight.js": "~11.13.0"
   },
   "devDependencies": {
     "@babel/preset-env": "^7.22.9",
